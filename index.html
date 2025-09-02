@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>uber</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
+        integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="shortcut icon"
+        href="data:image/png;base64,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"
+        type="image/x-icon">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+
+        #pick {
+            width: 800px;
+            margin-left: 230px;
+        }
+
+        span p {
+            width: 380px;
+            margin-left: 450px;
+        }
+    </style>
+</head>
+
+
+<body>
+    <!-- nav bar -->
+
+    <nav class="navbar navbar-expand-lg bg-dark">
+        <div class="container">
+            <a class="navbar-brand text-light fs-2" href="#">Uber</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+                    <li class="nav-item">
+                        <a class="nav-link active text-light" aria-current="page" href="#">Ride</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link text-light" href="#">Drive</a>
+                    </li>
+                    <li class="nav-item ">
+                        <a class="nav-link text-light" href="#">Business</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle text-light" href="#" role="button" data-bs-toggle="dropdown"
+                            aria-expanded="false">
+                            About
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Action</a></li>
+                            <li><a class="dropdown-item" href="#">Another action</a></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><a class="dropdown-item" href="#">Something else here</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link disabled" aria-disabled="true"></a>
+                    </li>
+                </ul>
+
+                <div class="d-flex">
+                    <ul type="none" class="d-flex justify-content-evenly gap-3 me-3">
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#"><i class="fa-solid fa-globe"
+                                    style="color: #ffffff;"></i>EN</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">Help</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link text-light" href="#">Login</a>
+                        </li>
+                    </ul>
+
+                </div>
+
+                <button class="btn btn-light text-dark rounded-5 " type="submit">Search</button>
+
+            </div>
+        </div>
+    </nav>
+    <!-- 1 section -->
+    <section class="firstsec">
+        <div class="first">
+            <h1 class="text-center mt-5 mb-5 fs-1 fw-bold">Move with Uber</h1>
+            <input class="p-2 mt-5 border border-dark border-1  rounded-2 mb-5" id="pick" type="text"
+                placeholder="pickup location">
+            <span>
+                <p id="log" class="border border-1 p-4 rounded-2 mt-5 ">
+                    Log in to see your recent activity
+                    <button class="btn btn-dark text-light rounded-5 " type="submit">Login</button>
+                </p>
+            </span>
+        </div>
+    </section>
+    <!-- section2 -->
+    <section class="suggestions-sec">
+        <div class="container">
+            <h2 class="">Suggestions</h2>
+            <div style="height: 100vh;" class="row ">
+                <div class="col-4 d-flex h-50 col4 ">
+                    <div>
+                        <h6 class="mt-5">Ride</h6>
+                        <p>Go anywhere with Uber. Request a ride, hop in, and go.</p>
+                        <button class="btn btn-light text-dark rounded-5 " type="submit">Login</button>
+                    </div>
+                    <div>
+                        <img src="https://mobile-content.uber.com/launch-experience/ride.png" alt="">
+                    </div>
+                </div>
+                <div class="col-4  d-flex h-50 col4">
+                    <div>
+                        <h6 class="mt-5">Ride</h6>
+                        <p>Go anywhere with Uber. Request a ride, hop in, and go.</p>
+                        <button class="btn btn-light text-dark rounded-5 " type="submit">Login</button>
+                    </div>
+                    <div>
+                        <img src="https://mobile-content.uber.com/launch-experience/ride.png" alt="">
+                    </div>
+                </div>
+                <div class="col-4  d-flex h-50 col4">
+                    <div>
+                        <h6 class="mt-5">Ride</h6>
+                        <p>Go anywhere with Uber. Request a ride, hop in, and go.</p>
+                        <button class="btn btn-light text-dark rounded-5 " type="submit">Login</button>
+                    </div>
+                    <div>
+                        <img src="https://mobile-content.uber.com/launch-experience/ride.png" alt="">
+                    </div>
+                </div>
+                <div class="col-4  d-flex h-50 col4">
+                    <div>
+                        <h6 class="mt-5">Ride</h6>
+                        <p>Go anywhere with Uber. Request a ride, hop in, and go.</p>
+                        <button class="btn btn-light text-dark rounded-5 " type="submit">Login</button>
+                    </div>
+                    <div>
+                        <img src="https://mobile-content.uber.com/launch-experience/ride.png" alt="">
+                    </div>
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+    <section class="container">
+        <div class="d-flex gap-5">
+            <div class="content">
+                <h3 class="mb-5">Log in to see your account details</h3>
+                <p class="mb-5">View past trips, tailored suggestions, support resources, and more.</p>
+                <button class="btn btn-dark text-light rounded-2 " type="submit">Login in to your account</button>
+            </div>
+            <div class="img">
+                <img src="https://www.uber-assets.com/image/upload/v1753139368/assets/85/0e6b6d-a29e-4960-bcab-46de99547d24/original/Signup-roundededge-1.svg"
+                                    alt="">
+            </div>
+        </div>
+    </section>
+
+</body>
+
+</html>
